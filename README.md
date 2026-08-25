@@ -1,10 +1,12 @@
 # Global Rewards in Multi-Agent Deep Reinforcement Learning for Autonomous Mobility on Demand Systems
 
+*This repository has the same content as https://github.com/HeikoFHH/GR-MADRL-AMoD.*
+
 This software uses multi-agent SAC with a central bipartite matching in combination with credit assignment based on COMA to train and test a policy, represented by a neural network, that dispatches vehicles to requests in an autonomous mobility on demand system.
 
 This method is proposed in:
 
-> Heiko Hoppe, Tobias Enders, Quentin Cappart, Maximilian Schiffer (2024). Global Rewards in Multi-Agent Deep Reinforcement Learning for Autonomous Mobility on Demand Systems. Proceedings of the 6th Annual Learning for Dynamics & Control Conference (L4DC), Proceedings of Machine Learning Research (PMLR), voume 242, pp. 260-272.
+> Heiko Hoppe, Tobias Enders, Quentin Cappart, Maximilian Schiffer (2024). Global Rewards in Multi-Agent Deep Reinforcement Learning for Autonomous Mobility on Demand Systems. Proceedings of the 6th Annual Learning for Dynamics & Control Conference (L4DC), Proceedings of Machine Learning Research (PMLR), voume 242, pp. 260-272. https://proceedings.mlr.press/v242/hoppe24a.html.
 
 All components (code, data, etc.) required to run the code for the instances considered in the paper are provided here. This includes the greedy benchmark algorithm.
 
